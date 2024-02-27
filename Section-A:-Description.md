@@ -4,11 +4,11 @@ A1) This system is called AdressBookApplication. As the name entails, this appli
 
 **What Works:** Other than the constant need to enter the text file the user wants to edit, all my methods for my Menu class works. For "Loading From File" method I am able to swap out files and tell the user if the file already exists or if a new one is created. For "Addition" method I am able to write new entries to text file specified by the user without having the file be completely overwritten. For "Removal" method, I am able to removed a specified entries, however I implemented it different from the professor's example. While the professor used numbers to dictate data entry, I implemented it where the user would first look by last name(same as the professor), but they would have to type the first name of the entry they wish to delete. For "Find" method, I am able to search entries based on last names if it has or at least the beginning contains the same letter(s) as the user input. For "Listing" method, I am able to view all the entries in any specified text file. For "quit" method, I am able to end the Menu loop.
 
-A2) List of Classes:
-* AddressBookApplication:
-* AddressBook:
-* AddressEntry:
-* Menu:
+A2) **List of Classes:**
+* **AddressBookApplication:** (0(n)) Main purpose is to create an instance of the 'Menu' class and call the menuSelection().
+* **AddressBook:** (O(1)) Main purpose is to call different methods from the 'Menu' and 'AddressEntry' class. Also to add elements to the Linked HashMap
+* **AddressEntry:**(O(1)) One of the most important class for this project. Main purpose is the logic behind the all file manipulation (write,read,find,etc). Also it initializes the Linked HashMap and sets the Key:Values associated with the HashMap.
+* **Menu:** (O(1)) Main purpose is to navigate the code with its method menuSelection(). It also takes User's input to set values to the variables (ex: firstName, lastName,etc). In addition, it loads the User inputted text file or creates one if it has not been created yet.
 
 
 
